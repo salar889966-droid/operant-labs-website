@@ -101,6 +101,12 @@ const capabilitiesList = [
     href: "/capabilities/managed-ai-operations",
     icon: Activity,
   },
+  {
+    name: "QA, UX & Product Testing",
+    description: "Independent software quality and usability validation",
+    href: "/testing-ux",
+    icon: ShieldCheck,
+  },
 ];
 
 // Industries for the Mega Menu
